@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Hemanth C | Portfolio - Web Developer</title>
+  </head>
+  <body>
+    
+    <header>
+      <h1>Hemanth C</h1>
+      <p>Web Developer | Creative Thinker</p>
+      <nav>
+        <ul>
+          <li><a href="#">Home</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      
+      <section id="about">
+        <h2>About Me</h2>
+        <p>
+          Hello, my name is Hemanth. I am an engineer and passionate web
+          developer who enjoys building websites using HTML, CSS, and JavaScript.
+        </p>
+        <img src="images/me.jpeg" width="250" alt="Portrait of Hemanth C" />
+      </section>
+
+      <section id="skills">
+        <h2>Skills</h2>
+        <ul>
+          <li>
+            <strong>Frontend:</strong> React.js, JavaScript, Semantic HTML5, CSS3
+          </li>
+          <li><strong>Backend:</strong> Node.js, Express.js, APIs</li>
+          <li><strong>Database:</strong> MongoDB, Mongoose</li>
+          <li><strong>Core Programming:</strong> C Programming</li>
+        </ul>
+      </section>
+
+      <section id="experience">
+        <h2>Professional Experience</h2>
+        <article>
+          <h3>Clerk</h3>
+          <p>
+            <span>Koodali Grama Panchayat, Kannur</span> |
+            <span>December 2025 - Present</span>
+          </p>
+          <ul>
+            <li>
+              Successfully coordinated and achieved a landmark 100% tax
+              collection drive for the local body.
+            </li>
+            <li>
+              Drafted essential official reports, public notices, and
+              administrative documentation in English and Malayalam.
+            </li>
+            <li>
+              Utilized digital tools to enhance administrative speed and
+              workflow accuracy for public requests.
+            </li>
+          </ul>
+        </article>
+      </section>
+
+      <section id="contact">
+        <h2>Contact</h2>
+        <form action="" method="POST">
+          <fieldset>
+            <legend>Contact Form</legend>
+            
+            <p>
+              <label for="name">Name:</label>
+              <input type="text" id="name" name="name" required placeholder="Enter your name" />
+            </p>
+
+            <p>
+              <label for="email">Email:</label>
+              <input type="email" id="email" name="email" required placeholder="Enter your email" />
+            </p>
+
+            <p>
+              <label for="phone">Phone Number:</label>
+              <input type="tel" id="phone" name="phone" required pattern="[0-9]{10}" placeholder="e.g. 1234567890" />
+            </p>
+
+            <p>
+              <label for="message">Message:</label><br />
+              <textarea name="message" id="message" rows="4" required placeholder="Enter your message"></textarea>
+            </p>
+
+            <p>
+              <label>Gender:</label>
+              <label for="male">
+                <input type="radio" id="male" name="gender" value="male" /> Male
+              </label>
+              <label for="female">
+                <input type="radio" id="female" name="gender" value="female" /> Female
+              </label>
+              <label for="other">
+                <input type="radio" id="other" name="gender" value="other" /> Other
+              </label>
+            </p>
+
+            <p>
+              <label for="birthdate">Birth Date:</label>
+              <input type="date" id="birthdate" name="birthdate" required />
+            </p>
+
+            <p>
+              <label>Hobbies:</label>
+              <label for="movies">
+                <input type="checkbox" id="movies" name="hobbies" value="movies" /> Movies
+              </label>
+              <label for="reading">
+                <input type="checkbox" id="reading" name="hobbies" value="reading" /> Reading
+              </label>
+              <label for="sports">
+                <input type="checkbox" id="sports" name="hobbies" value="sports" /> Sports
+              </label>
+              <label for="music">
+                <input type="checkbox" id="music" name="hobbies" value="music" /> Music
+              </label>
+            </p>
+
+            <p>
+              <input type="checkbox" id="newsletter" name="newsletter" />
+              <label for="newsletter">Subscribe to newsletter</label>
+            </p>
+
+            <p>
+              <input type="submit" value="Submit" />
+            </p>
+          </fieldset>
+        </form>
+      </section>
+
+      <footer>
+        <p>&copy; 2026 Hemanth | Email: hemanthc2021@gmail.com</p>
+      </footer>
+
+    </main>
+  </body>
+</html>
